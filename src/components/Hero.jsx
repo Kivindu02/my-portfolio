@@ -49,14 +49,13 @@ export default function Hero() {
           </h1>
 
           <p className="mt-4 text-lg md:text-xl text-muted-foreground font-medium">
-            Computer Science Undergraduate · Aspiring AI/ML Engineer · DevOps &
-            MLOps Enthusiast
+            Computer Science Undergraduate · Aspiring DevOps Engineer · Cloud & Kubernetes Enthusiast
           </p>
 
           <p className="mt-6 text-base text-foreground/80 max-w-xl">
-            I am a Computer Science undergraduate at the University of Sri
-            Jayewardenepura and an aspiring AI/ML Engineer, passionate about
-            building intelligent and scalable systems.
+            I am a Computer Science undergraduate at the University of Sri Jayewardenepura,
+            passionate about cloud computing, automation, containerization, and building
+            scalable infrastructure with modern DevOps practices.
           </p>
 
           {/* SOCIAL ICONS */}

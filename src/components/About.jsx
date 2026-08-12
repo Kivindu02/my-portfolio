@@ -2,9 +2,21 @@ import { Brain, Code2, Rocket } from "lucide-react";
 import SectionHeader from "./SectionHeader.jsx";
 
 const highlights = [
-  { icon: Code2, title: "Full-Stack Skills", desc: "Java, Python, JavaScript with Docker & Kubernetes." },
-  { icon: Brain, title: "AI/ML Focus", desc: "Hands-on with RAG systems & LangChain." },
-  { icon: Rocket, title: "Curious Builder", desc: "Solving problems with impactful solutions." },
+  {
+    icon: Code2,
+    title: "Cloud & Containers",
+    desc: "Building and deploying applications with Docker, Kubernetes, and AWS."
+  },
+  {
+    icon: Rocket,
+    title: "CI/CD & Automation",
+    desc: "Creating automated workflows using GitHub Actions, Jenkins, and DevOps practices."
+  },
+  {
+    icon: Brain,
+    title: "Continuous Learner",
+    desc: "Exploring cloud technologies, infrastructure, and modern DevOps tools."
+  },
 ];
 
 export default function About() {
@@ -14,10 +26,33 @@ export default function About() {
         <SectionHeader eyebrow="About Me" title="A passionate learner & builder" />
         <div className="grid md:grid-cols-5 gap-10 mt-12 items-start">
           <div className="md:col-span-3 space-y-4 text-foreground/80 leading-relaxed">
-            <p>I am a Computer Science undergraduate at the University of Sri Jayewardenepura and an aspiring AI/ML Engineer, with a strong interest in building intelligent and scalable systems.</p>
-            <p>I have experience with Java, Python, and JavaScript, along with tools such as Docker and Kubernetes. My interests lie in AI/ML and microservices architecture, where I enjoy developing real-world applications.</p>
-            <p>Currently, I am focused on learning and applying AI/ML concepts through hands-on projects, including microservices-based applications and Retrieval-Augmented Generation (RAG) systems using LangChain.</p>
-            <p>I am a curious learner who enjoys solving problems and building impactful solutions, and I am open to opportunities in AI/ML and software engineering.</p>
+            <p>
+              I am a Computer Science undergraduate at the University of Sri Jayewardenepura
+              with a strong passion for DevOps, cloud computing, and modern infrastructure.
+              I enjoy building reliable, scalable, and automated systems that make software
+              delivery faster and more efficient.
+            </p>
+
+            <p>
+              I have experience with Java, Python, and JavaScript, along with technologies
+              such as Docker, Kubernetes, Git, and Linux. I enjoy working with containerized
+              applications, infrastructure, and automation tools while continuously improving
+              my knowledge of cloud platforms like AWS.
+            </p>
+
+            <p>
+              Through hands-on projects, I have built microservices-based applications,
+              implemented container orchestration with Kubernetes, and worked with CI/CD
+              pipelines using GitHub Actions and Jenkins. These projects have strengthened
+              my understanding of deployment automation, scalability, and system reliability.
+            </p>
+
+            <p>
+              I am always eager to learn new technologies and best practices in DevOps,
+              cloud infrastructure, and Site Reliability Engineering (SRE), and I am
+              seeking opportunities to contribute as a DevOps Engineer while continuing
+              to grow my technical expertise.
+            </p>
           </div>
           <div className="md:col-span-2 space-y-4">
             {highlights.map((h) => (

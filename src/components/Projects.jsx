@@ -2,11 +2,83 @@ import { Github, ExternalLink } from "lucide-react";
 import SectionHeader from "./SectionHeader.jsx";
 
 const projects = [
-  { title: "AI Chatbot with RAG", desc: "Built an intelligent chatbot using Retrieval-Augmented Generation to answer domain-specific queries.", tech: ["Python", "LangChain", "OpenAI API"], image: "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=500&fit=crop", github: "https://github.com/Kivindu02" },
-  { title: "Microservices E-commerce Platform", desc: "Designed scalable microservices architecture with service discovery and API gateway.", tech: ["Spring Boot", "Docker", "Kubernetes"], image: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&h=500&fit=crop", github: "https://github.com/Kivindu02" },
-  { title: "Face Recognition System", desc: "Developed a real-time face detection and recognition system.", tech: ["Python", "OpenCV"], image: "https://images.unsplash.com/photo-1557804506-669a67965ba0?w=800&h=500&fit=crop", github: "https://github.com/Kivindu02" },
-  { title: "Fitness Center Management System", desc: "Built a system to manage memberships, trainers, and schedules.", tech: ["Java", "MySQL"], image: "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&h=500&fit=crop", github: "https://github.com/Kivindu02" },
-  { title: "DevOps CI/CD Pipeline", desc: "Implemented CI/CD pipeline for automated deployment.", tech: ["Jenkins", "Docker", "AWS"], image: "https://images.unsplash.com/photo-1667372393119-3d4c48d07fc9?w=800&h=500&fit=crop", github: "https://github.com/Kivindu02" },
+  {
+    title: "CoRent – Cloud-Native Smart Rental Platform",
+    desc: "Built a cloud-native rental management platform using Spring Boot microservices, React, Docker, Kubernetes, Kafka, and gRPC. Features JWT authentication, AI-powered property search with RAG, and CI/CD automation using GitHub Actions.",
+    tech: [
+      "Spring Boot",
+      "React",
+      "Docker",
+      "Kubernetes",
+      "Kafka",
+      "gRPC",
+      "GitHub Actions",
+      "PostgreSQL",
+      "FastAPI"
+    ],
+    image:
+      "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&h=500&fit=crop",
+    github: "https://github.com/Kivindu02/smart-rental-platform",
+    demo: ""
+  },
+
+  {
+    title: "GitOps CI/CD Pipeline",
+    desc: "Designed and implemented a GitOps-based CI/CD pipeline using GitHub Actions and ArgoCD. Automated Docker image builds, registry publishing, and Kubernetes deployments for continuous delivery.",
+    tech: [
+      "GitHub Actions",
+      "ArgoCD",
+      "Docker",
+      "Kubernetes",
+      "GitOps",
+      "Node.js",
+      "Express"
+    ],
+    image:
+      "https://images.unsplash.com/photo-1667372393119-3d4c48d07fc9?w=800&h=500&fit=crop",
+    github: "https://github.com/Kivindu02/GitHub-Actions-ArgoCD-GitOps",
+    demo: ""
+  },
+
+  {
+    title: "Medical AI Chatbot with RAG",
+    desc: "Developed a Retrieval-Augmented Generation (RAG) medical chatbot using LangChain, Pinecone, and Llama 3.1. Containerized with Docker and deployed to AWS using GitHub Actions and Amazon ECR.",
+    tech: [
+      "Python",
+      "Flask",
+      "LangChain",
+      "Llama 3.1",
+      "Pinecone",
+      "Docker",
+      "AWS EC2",
+      "Amazon ECR",
+      "GitHub Actions"
+    ],
+    image:
+      "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=800&h=500&fit=crop",
+    github:
+      "https://github.com/Kivindu02/Medical-Chatbot-with-LLMs-LangChain-Pinecone-Flask",
+    demo: ""
+  },
+
+  {
+    title: "Brain Tumor Detection Using Deep Learning",
+    desc: "Developed an end-to-end deep learning system for brain tumor classification using Transfer Learning with VGG16. Built a Flask web application for real-time MRI image prediction.",
+    tech: [
+      "Python",
+      "TensorFlow",
+      "Keras",
+      "VGG16",
+      "Flask",
+      "OpenCV",
+      "Scikit-learn"
+    ],
+    image:
+      "https://images.unsplash.com/photo-1576671081837-49000212a370?w=800&h=500&fit=crop",
+    github:
+      "https://github.com/Kivindu02/Cancer-Detection-Using-Deep-Learning",
+    demo: ""
+  }
 ];
 
 export default function Projects() {
@@ -29,13 +101,28 @@ export default function Projects() {
                   ))}
                 </div>
                 <div className="mt-5 flex gap-2">
-                  <a href={p.github} target="_blank" rel="noreferrer" className="flex-1 inline-flex items-center justify-center px-3 py-2 text-sm rounded-md border border-border hover:bg-muted transition">
-                    <Github className="mr-2 h-4 w-4" /> Code
+                <a
+                  href={p.github}
+                  target="_blank"
+                  rel="noreferrer"
+                  className={p.demo ? "flex-1 inline-flex items-center justify-center px-3 py-2 text-sm rounded-md border border-border hover:bg-muted transition" : "w-full inline-flex items-center justify-center px-3 py-2 text-sm rounded-md border border-border hover:bg-muted transition"}
+                >
+                  <Github className="mr-2 h-4 w-4" />
+                  Code
+                </a>
+
+                {p.demo && (
+                  <a
+                    href={p.demo}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="flex-1 inline-flex items-center justify-center px-3 py-2 text-sm rounded-md text-primary-foreground bg-gradient-to-r from-primary to-primary-glow hover:opacity-90 transition"
+                  >
+                    <ExternalLink className="mr-2 h-4 w-4" />
+                    Demo
                   </a>
-                  <a href={p.github} target="_blank" rel="noreferrer" className="flex-1 inline-flex items-center justify-center px-3 py-2 text-sm rounded-md text-primary-foreground bg-gradient-to-r from-primary to-primary-glow hover:opacity-90 transition">
-                    <ExternalLink className="mr-2 h-4 w-4" /> Demo
-                  </a>
-                </div>
+                )}
+              </div>
               </div>
             </article>
           ))}

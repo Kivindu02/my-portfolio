@@ -34,6 +34,22 @@ export default function Hero() {
       />
 
       <div className="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center relative z-10">
+
+        {/* RIGHT IMAGE — first on mobile, unchanged position on desktop */}
+        <div className="order-first md:order-last flex justify-center md:justify-end animate-scale-in">
+          <div className="relative">
+            <div
+              aria-hidden
+              className="absolute inset-0 rounded-full blur-2xl opacity-50"
+              style={{ background: "var(--gradient-primary)" }}
+            />
+            <img
+              src={profile}
+              alt="Kivindu Rajamanukula"
+              className="relative w-48 h-48 md:w-80 md:h-80 rounded-full object-cover border-4 border-background shadow-[var(--shadow-glow)]"
+            />
+          </div>
+        </div>
         
         {/* LEFT CONTENT */}
         <div className="animate-fade-in">
@@ -92,21 +108,6 @@ export default function Hero() {
           </div>
         </div>
 
-        {/* RIGHT IMAGE */}
-        <div className="flex justify-center md:justify-end animate-scale-in">
-          <div className="relative">
-            <div
-              aria-hidden
-              className="absolute inset-0 rounded-full blur-2xl opacity-50"
-              style={{ background: "var(--gradient-primary)" }}
-            />
-            <img
-              src={profile}
-              alt="Kivindu Rajamanukula"
-              className="relative w-64 h-64 md:w-80 md:h-80 rounded-full object-cover border-4 border-background shadow-[var(--shadow-glow)]"
-            />
-          </div>
-        </div>
       </div>
     </section>
   );

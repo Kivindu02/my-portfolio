@@ -68,7 +68,7 @@ export default function Contact() {
         <SectionHeader eyebrow="Contact" title="Let's work together" />
 
         <p className="text-center text-gray-600 max-w-xl mx-auto mt-4 text-sm sm:text-base">
-          Open to opportunities in AI/ML and software engineering. Feel free to reach out!
+          Open to opportunities in DevOps, Cloud, and Software Engineering. Feel free to reach out!
         </p>
 
         <div className="mt-10 sm:mt-12">

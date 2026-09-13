@@ -65,7 +65,7 @@ export default function Hero() {
           </h1>
 
           <p className="mt-4 text-lg md:text-xl text-muted-foreground font-medium">
-            Computer Science Undergraduate · Aspiring DevOps Engineer · Cloud & Kubernetes Enthusiast
+            Computer Science Undergraduate · Aspiring DevOps Engineer · Cloud Enthusiast
           </p>
 
           <p className="mt-6 text-base text-foreground/80 max-w-xl">

@@ -7,7 +7,7 @@ export default function Hero() {
 
   const socials = [
     { icon: Github, href: "https://github.com/Kivindu02", label: "GitHub" },
-    { icon: Facebook, href: "https://facebook.com", label: "Facebook" },
+    { icon: Facebook, href: "https://web.facebook.com/profile.php?id=100009380659343", label: "Facebook" },
     {
       icon: Linkedin,
       href: "https://www.linkedin.com/in/kivindu-rajamanukula-6802a5339/",
